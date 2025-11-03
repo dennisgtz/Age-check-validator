@@ -1,0 +1,17 @@
+body{
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 1em;
+    background-color: blanchedalmond;
+}
+#resultElement{
+    color: chocolate;
+}
+#mySubmit{
+    padding: 5px;
+    border-radius: 5px;
+    color: tomato;
+}
+#myLabel{
+    font-family: 'Courier New', Courier, monospace;
+}
